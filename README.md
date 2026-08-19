@@ -392,7 +392,7 @@ Customer-Segmentation-Analysis/
 
 ```bash
 
-git clone https://github.com/yourusername/Customer-Segmentation-Analysis.git
+git clone https://github.com/Darshanven/Customer_Segmentation_Analysis.git
 
 ```
 
