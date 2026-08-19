@@ -1,0 +1,5 @@
+Cluster_Name,Customers,Avg_Recency,Avg_Frequency,Avg_Monetary,Total_Revenue,Customer_Percentage,Revenue_Percentage
+High Value Customers,269,8.25,1.96,459.09,123494.02,13.55,11.67
+Low Value Customers,436,226.29,1.1,126.35,55088.03,21.96,5.21
+Loyal Customers,639,47.51,1.26,295.89,189074.05,32.19,17.87
+Potential Customers,641,124.33,2.62,1077.47,690656.81,32.29,65.26

@@ -1,0 +1,8 @@
+Segment,Customers,Avg_Recency,Avg_Frequency,Avg_Monetary,Total_Revenue,Revenue_Percentage
+At Risk,877,168.27,1.88,518.84,455026.88,5.11
+At Risk High Value,448,106.07,4.69,2136.95,957353.89,10.74
+Champions,1319,17.09,9.38,4932.94,6506541.99,73.01
+Lost Customers,758,193.6,1.09,260.34,197336.65,2.21
+Lost High Value,104,158.69,1.0,1983.44,206278.18,2.31
+Loyal Customers,442,23.18,2.32,1066.65,471459.17,5.29
+Potential Loyalists,391,26.32,1.16,300.28,117411.14,1.32
